@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Gửi Em ❤️</title>
+     <link rel="stylesheet" href="style.css">
+     <!-- Font mềm mại lãng mạn -->
+     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@400;500&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+     <!-- Audio nền lofi chill -->
+     <!-- // CHÈN LINK ẢNH/NHẠC Ở ĐÂY -->
+     <audio id="bgMusic" loop>
+          <source src="https://assets.mixkit.co/music/preview/mixkit-romantic-acoustic-guitar-ambient-2751.mp3"
+               type="audio/mpeg">
+     </audio>
+
+     <!-- Background Bokeh Effects -->
+     <div class="bokeh"></div>
+     <div class="bokeh"></div>
+     <div class="bokeh"></div>
+
+     <div id="main-container">
+          <!-- Lời mời gọi gõ chữ -->
+          <h1 id="typewriter-text"></h1>
+
+          <div class="envelope-container" id="envelope">
+               <div class="back"></div>
+               <!-- Letter bên trong phong bì -->
+               <div class="letter-preview"></div>
+               <!-- Các nắp phong bì -->
+               <div class="front-left"></div>
+               <div class="front-right"></div>
+               <div class="front-bottom"></div>
+               <div class="top-flap"></div>
+          </div>
+     </div>
+
+     <!-- Lá thư to hiện lên màn hình -->
+     <div id="letter-overlay" class="hidden">
+          <div class="paper">
+               <!-- // THAY ĐỔI TEXT Ở ĐÂY -->
+               <p class="greeting">Gửi cô gái bé nhỏ của anh nhân ngày 8/3 ❤️</p>
+               <div class="message-content">
+                    <p>Anh không phải là người quá giỏi dùng lời hoa mỹ, cũng không hay nói những câu ngôn tình, nhưng
+                         anh muốn dành tất cả sự chân thành và dịu dàng nhất của mình cho em.</p>
+                    <p>Cảm ơn em vì đã đến, đã bao dung và luôn ở bên cạnh anh. Thế giới ngoài kia dẫu có bận rộn hay
+                         mỏi mệt thế nào, chỉ cần về bên em là anh thấy bình yên.</p>
+                    <p>Chúc em một ngày 8/3 thật rạng rỡ, lúc nào cũng cười thật tươi và hãy luôn hạnh phúc khi ở cạnh
+                         anh nhé.</p>
+               </div>
+               <!-- // THAY ĐỔI TEXT Ở ĐÂY -->
+               <p class="signoff">Yêu em,<br>hơn cả những gì anh có thể nói ra.</p>
+          </div>
+     </div>
+
+     <!-- Confetti JS CDN cho hiệu ứng hạt -->
+     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+     <script src="script.js"></script>
+</body>
+
+</html>
